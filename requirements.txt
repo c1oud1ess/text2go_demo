@@ -1,0 +1,9 @@
+﻿fair-esm
+faiss-cpu
+biopython
+torch
+tqdm
+requests
+pyyaml
+fastapi
+uvicorn[standard]

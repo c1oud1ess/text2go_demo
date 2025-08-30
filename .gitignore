@@ -1,0 +1,12 @@
+cat > .gitignore <<'EOF'
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+!data/.gitkeep
+*.index
+*.npy
+*.pkl
+EOF
+mkdir -p data && touch data/.gitkeep
